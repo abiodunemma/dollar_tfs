@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'forgot_password.dart';
 
 void main() {
   runApp(const SignIn());
@@ -160,7 +161,14 @@ class CurvedSplitScreen extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.end,
                   children: [
                     TextButton(
-                      onPressed: () {},
+                      onPressed: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const ForgotPassword(),
+                          ),
+                        );
+                      },
                       child: const Text(
                         "Sign Up",
                         style: TextStyle(
