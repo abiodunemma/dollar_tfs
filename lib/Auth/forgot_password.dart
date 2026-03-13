@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../Currency/Exchange.dart';
 
 class ForgotPassword extends StatefulWidget {
   const ForgotPassword({super.key});
@@ -115,7 +116,12 @@ class _ForgotPasswordState extends State<ForgotPassword> {
                         height: 48,
                         child: ElevatedButton(
                           onPressed: () {
-                            // Handle button press
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) => const Exchange(),
+                              ),
+                            );
                           },
                           style: ElevatedButton.styleFrom(
                             backgroundColor: const Color(0xFF3629B7),
